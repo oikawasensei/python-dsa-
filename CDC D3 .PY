@@ -96,7 +96,7 @@
 #     print(animal.speak())   # Same method call, different behavior per class
 #     print(animal.info())
 #     print("-" * 40)
-s = input("Enter a palindrome: ")
+s = input("Enter a palindrome: ") 
 if s == s[::-1]:
     print("The string is a palindrome.")
 else:
